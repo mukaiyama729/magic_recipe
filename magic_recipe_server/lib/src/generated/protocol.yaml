@@ -1,2 +1,9 @@
 greeting:
   - hello:
+recipes:
+  - generateRecipe:
+  - getRecipeById:
+  - getRecipes:
+  - deleteRecipe:
+sample:
+  - generateRecipeSample:
